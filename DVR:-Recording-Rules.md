@@ -24,7 +24,7 @@ Specifying the SeriesID will return the matching Series rule (if any). It will n
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
 | Cmd | string | "add" |
 | SeriesID | string | SeriesID identifying the series to record. |
-| RecentOnly | bool | Optional. Record only recent episodes (0/1). |
+| RecentOnly | bool | Optional. Record only recent episodes (default 0). |
 | ChannelOnly | string | Optional. Record only on this channel (virtual channel number). |
 | DateTimeOnly | int64 | Optional. Record only if the start date and time exactly matches (UTC unixtime). |
 | StartPadding | uint | Optional. Start recording early (seconds, default 30s, max 1h).
