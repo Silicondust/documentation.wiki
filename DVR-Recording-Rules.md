@@ -1,12 +1,10 @@
 ### Introduction:
 
-There are two main types of recording rules - Series and DateTimeOnly.
+A Series rule will record every unique episode that matches the given criteria within a TV series. If the rule refers to a move the rule will automatically expire once the movie has been recorded. For non-movies the rule will stay in effect and not expire. Only one Series rule can exist per TV series.
 
-A Series rule will record every unique episode that matches the given criteria and continue to do so until the rule is deleted. Only one Series rule can exist per series.
+A DateTimeOnly rule will record a single airing of the specified TV series at the specified date/time then automatically expire. Multiple DateTimeOnly rules can exist for the same series.
 
-A DateTimeOnly rule will record a single episode at the exact specified date/time then automatically expire. Multiple DateTimeOnly rules can exist for the same series.
-
-### URL:
+### API URL:
  `https://my.hdhomerun.com/api/recording_rules`
 
 ### List recording rules:
