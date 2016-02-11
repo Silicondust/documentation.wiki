@@ -1,6 +1,6 @@
 ### Introduction:
 
-A Series rule will record every unique episode that matches the given criteria within a TV series. If the rule refers to a move the rule will automatically expire once the movie has been recorded. For non-movies the rule will stay in effect and not expire. Only one Series rule can exist per TV series.
+A Series rule will record every unique episode that matches the given criteria within a TV series. If the rule refers to a movie the rule will automatically expire once the movie has been recorded. For TV shows and other content the rule will stay in effect and not expire. Only one Series rule can exist per TV series.
 
 A DateTimeOnly rule will record a single airing of the specified TV series at the specified date/time then automatically expire. Multiple DateTimeOnly rules can exist for the same series.
 
