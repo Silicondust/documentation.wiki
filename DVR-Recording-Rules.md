@@ -18,6 +18,8 @@ A DateTimeOnly rule will record a single airing of the specified TV series or mo
 
 Specifying the SeriesID will return the matching Series or Movie rule (if any). It will not return DateTimeOnly rules.
 
+Returns: Details of one or all recording rules, or "null" if no matching rules exist.
+
 ### Add a recording rule:
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
@@ -31,6 +33,10 @@ Specifying the SeriesID will return the matching Series or Movie rule (if any). 
 | EndPadding | uint | Optional. Continue recording past end (seconds, default 30s, max 3h).
 
 A DateTimeOnly rule is created when DateTimeOnly is specified, otherwise a Series or Movie rule is created.
+
+If a Series or Movie rule for the given SeriesID already exists the request is ignored.
+
+Returns: Details of the recording rule that was created, details of the recording rule that already existed, or "null" on failure.
 
 ### Modify a recording rule:
 | Parameter  | Type   | Description |
@@ -48,6 +54,8 @@ The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID w
 
 It is not possible to convert between a Series, Movie, or DateTimeOnly rule or to modify the DateTimeOnly property.
 
+Returns: Details of the recording rule after modification, or "null" on failure.
+
 ### Change the priority of a recording rule:
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
@@ -55,6 +63,8 @@ It is not possible to convert between a Series, Movie, or DateTimeOnly rule or t
 | Cmd | string | "change" |
 | RecordingRuleID | uint64 | ID identifying the rule to modify. |
 | AfterRecordingRuleID | uint64 | The new priority of the rule by specifying which rule it should be directly after, or 0 to make the highest priority. |
+
+Returns: Details of the recording rule after modification, or "null" on failure.
 
 ### Delete a recording rule:
 | Parameter  | Type   | Description |
@@ -65,3 +75,5 @@ It is not possible to convert between a Series, Movie, or DateTimeOnly rule or t
 | SeriesID | string | Optional. SeriesID identifying the series or movie to delete. |
 
 The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID will delete the matching Series or Movie rule (if any). The RecordingRuleID must be specified to delete DateTimeOnly rules.
+
+Returns: "null".
