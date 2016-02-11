@@ -8,7 +8,7 @@
 | RecordingRuleID | uint64 | Optional filter. |
 | SeriesID | string | Optional filter. |
 
-Specifying the SeriesID will match the one normal rule for the given SeriesID (if any). It will not match rules specifing an exact time to record (DateTimeOnly specified).
+Specifying the SeriesID will match the one normal rule for the given SeriesID (if one exists). It will not match rules specifying an exact time to record (DateTimeOnly specified).
 
 ### Add recording rule:
 | Parameter  | Type   | Description |
