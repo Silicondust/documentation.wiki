@@ -44,7 +44,7 @@ A DateTimeOnly rule is created when DateTimeOnly is specified, otherwise a Serie
 | StartPadding | uint | Optional. Start recording early (seconds, default 30s, max 1h).
 | EndPadding | uint | Optional. Continue recording past end (seconds, default 30s, max 3h).
 
-The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID will modify the matching Series or Movie rule (if any).
+The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID will modify the matching Series or Movie rule (if any). To modify a DateTimeOnly rule the RecordingRuleID must be specified.
 
 It is not possible to convert between a Series, Movie, or DateTimeOnly rule or to modify the DateTimeOnly property.
 
@@ -64,4 +64,4 @@ It is not possible to convert between a Series, Movie, or DateTimeOnly rule or t
 | RecordingRuleID | uint64 | Optional. ID identifying the rule to delete. |
 | SeriesID | string | Optional. SeriesID identifying the series or movie to delete. |
 
-The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID will delete the matching Series or Movie rule (if any). It will not delete DateTimeOnly rules.
+The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID will delete the matching Series or Movie rule (if any). The RecordingRuleID must be specified to delete DateTimeOnly rules.
