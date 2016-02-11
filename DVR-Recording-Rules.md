@@ -40,7 +40,7 @@ A DateTimeOnly rule is created when DateTimeOnly is specified, otherwise a Serie
 | RecordingRuleID | uint64 | Optional. ID identifying the rule to modify. |
 | SeriesID | string | Optional. SeriesID identifying the series or movie to delete. |
 | RecentOnly | bool | Optional. Record only recent episodes (default 0). |
-| ChannelOnly | string | Optional. Record only on this channel (virtual channel number or "null" to remove). |
+| ChannelOnly | string | Optional. Record only on this channel (virtual channel number or "null" to remove channel restriction). |
 | StartPadding | uint | Optional. Start recording early (seconds, default 30s, max 1h).
 | EndPadding | uint | Optional. Continue recording past end (seconds, default 30s, max 3h).
 
