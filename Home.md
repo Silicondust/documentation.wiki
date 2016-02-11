@@ -1,4 +1,4 @@
 # HDHomeRun Developer Documentation
 
 ### DVR:
-* [Recording Rules](dvr/recording_rules)
+* [Recording Rules](dvr_recording_rules)
