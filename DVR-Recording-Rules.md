@@ -14,16 +14,16 @@ A DateTimeOnly rule will record a single airing of the specified TV series or mo
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
 | RecordingRuleID | uint64 | Optional. Return only the matching rule. |
-| SeriesID | string | Optional. Return only the matching Series rule. |
+| SeriesID | string | Optional. Return only the matching Series or Movie rule. |
 
-Specifying the SeriesID will return the matching Series rule (if any). It will not return DateTimeOnly rules.
+Specifying the SeriesID will return the matching Series or Movie rule (if any). It will not return DateTimeOnly rules.
 
 ### Add recording rule:
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
 | Cmd | string | "add" |
-| SeriesID | string | SeriesID identifying the series to record. |
+| SeriesID | string | SeriesID identifying the series or movie to record. |
 | RecentOnly | bool | Optional. Record only recent episodes (default 0). |
 | ChannelOnly | string | Optional. Record only on this channel (virtual channel number). |
 | DateTimeOnly | int64 | Optional. Record only if the start date and time exactly matches (UTC unixtime). |
@@ -36,6 +36,6 @@ Specifying the SeriesID will return the matching Series rule (if any). It will n
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
 | Cmd | string | "delete" |
 | RecordingRuleID | uint64 | Optional. ID identifying the rule to delete. |
-| SeriesID | string | Optional. SeriesID identifying the series being recorded. |
+| SeriesID | string | Optional. SeriesID identifying the series or movie being recorded. |
 
-The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID will delete the matching Series rule (if any). It will not delete DateTimeOnly rules.
+The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID will delete the matching Series or Movie rule (if any). It will not delete DateTimeOnly rules.
