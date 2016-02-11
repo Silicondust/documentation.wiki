@@ -54,7 +54,7 @@ It is not possible to convert between a Series, Movie, or DateTimeOnly rule or t
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
 | Cmd | string | "change" |
 | RecordingRuleID | uint64 | ID identifying the rule to modify. |
-| AfterRecordingRuleID | uint64 | ID identifying the rule this rule should be directly after, or 0 to move to the highest priority. |
+| AfterRecordingRuleID | uint64 | ID identifying the existing rule the RecordingRuleID specified rule should be directly after, or 0 to move to the highest priority. |
 
 ### Delete a recording rule:
 | Parameter  | Type   | Description |
