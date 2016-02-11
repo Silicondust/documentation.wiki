@@ -92,5 +92,8 @@ Returns: "null".
             "Priority": 1,
             "StartPadding": 30,
             "EndPadding": 30
+        },
+        {
+            ...
         }
     ]
