@@ -13,7 +13,7 @@ A DateTimeOnly rule will record a single airing of the specified TV series or mo
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
-| RecordingRuleID | uint64 | Optional. Return only the matching rule. |
+| RecordingRuleID | string | Optional. Return only the matching rule. |
 | SeriesID | string | Optional. Return only the matching Series or Movie rule. |
 
 Specifying the SeriesID will return the matching Series or Movie rule (if any). It will not return DateTimeOnly rules.
@@ -43,7 +43,7 @@ Returns: Details of the recording rule that was created, details of the recordin
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
 | Cmd | string | "change" |
-| RecordingRuleID | uint64 | Optional. ID identifying the rule to modify. |
+| RecordingRuleID | string | Optional. ID identifying the rule to modify. |
 | SeriesID | string | Optional. SeriesID identifying the series or movie to delete. |
 | RecentOnly | bool | Optional. Record only recent episodes (default 0). |
 | ChannelOnly | string | Optional. Record only on this channel (virtual channel number or "null" to remove channel restriction). |
@@ -61,8 +61,8 @@ Returns: Details of the recording rule after modification, or "null" on failure.
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
 | Cmd | string | "change" |
-| RecordingRuleID | uint64 | ID identifying the rule to modify. |
-| AfterRecordingRuleID | uint64 | The new priority of the rule by specifying which rule it should be directly after, or 0 to make the highest priority. |
+| RecordingRuleID | string | ID identifying the rule to modify. |
+| AfterRecordingRuleID | string | The new priority of the rule by specifying which rule it should be directly after, or 0 to make the highest priority. |
 
 Returns: Details of the recording rule after modification, or "null" on failure.
 
@@ -71,7 +71,7 @@ Returns: Details of the recording rule after modification, or "null" on failure.
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
 | Cmd | string | "delete" |
-| RecordingRuleID | uint64 | Optional. ID identifying the rule to delete. |
+| RecordingRuleID | string | Optional. ID identifying the rule to delete. |
 | SeriesID | string | Optional. SeriesID identifying the series or movie to delete. |
 
 The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID will delete the matching Series or Movie rule (if any). The RecordingRuleID must be specified to delete DateTimeOnly rules.
