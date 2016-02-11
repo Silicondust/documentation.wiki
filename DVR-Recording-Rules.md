@@ -77,3 +77,20 @@ Returns: Details of the recording rule after modification, or "null" on failure.
 The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID will delete the matching Series or Movie rule (if any). The RecordingRuleID must be specified to delete DateTimeOnly rules.
 
 Returns: "null".
+
+### Result format:
+    [
+        {
+            "RecordingRuleID": "403922",
+            "SeriesID": "11579711",
+            "Title": "Skyfall",
+            "Synopsis": "With MI6 under attack, James Bond comes to M's rescue when her daunting past comes back to haunt her, forcing him to seek revenge and take down whoever gets in his way in an effort to find the dangerous assassin before its too late. (3.5/4.0)",
+            "OriginalAirdate": 1351209600,
+            "ImageURL": "http://my.hdhomerun.com/fyimediaservices/v_3_3_6_1/Program.svc/96/1579711/Primary",
+            "ChannelOnly": "2.1",
+            "DateTimeOnly": 1455212160,
+            "Priority": 1,
+            "StartPadding": 30,
+            "EndPadding": 30
+        }
+    ]
