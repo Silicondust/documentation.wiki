@@ -97,3 +97,6 @@ Returns: "null".
             ...
         }
     ]
+
+### Future/Errata:
+Movie rules and DateTimeOnly rules do not currently expire. The expire functionality requires an update to the recording engine due for release in February 2016.
