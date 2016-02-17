@@ -28,6 +28,7 @@ Returns: Details of one or all recording rules, or "null" if no matching rules e
 | SeriesID | string | SeriesID identifying the series or movie to record. |
 | RecentOnly | bool | Optional. Record only recent episodes (default 0). |
 | ChannelOnly | string | Optional. Record only on this channel (virtual channel number). |
+| AfterOriginalAirdateOnly | int64 | Optional. Record only if the original airdate is the same or after (UTC unixtime). |
 | DateTimeOnly | int64 | Optional. Record only if the start date and time exactly matches (UTC unixtime). |
 | StartPadding | uint | Optional. Start recording early (seconds, default 30s, max 1h).
 | EndPadding | uint | Optional. Continue recording past end (seconds, default 30s, max 3h).
@@ -47,6 +48,7 @@ Returns: Details of the recording rule that was created, details of the recordin
 | SeriesID | string | Optional. SeriesID identifying the series or movie to delete. |
 | RecentOnly | bool | Optional. Record only recent episodes (default 0). |
 | ChannelOnly | string | Optional. Record only on this channel (virtual channel number or "null" to remove channel restriction). |
+| AfterOriginalAirdateOnly | int64 | Optional. Record only if the original airdate is the same or after (UTC unixtime). |
 | StartPadding | uint | Optional. Start recording early (seconds, default 30s, max 1h).
 | EndPadding | uint | Optional. Continue recording past end (seconds, default 30s, max 3h).
 
