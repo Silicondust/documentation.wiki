@@ -101,6 +101,6 @@ Returns: "null".
     ]
 
 ### Additional Details:
-Specifying AfterOriginalAirdateOnly will record only shows where the original airdate is known AND the original airdate is greater than or equal to the AfterOriginalAirdateOnly value. The DVR will not record when this option is specified if the original airdate is not known.
+Specifying AfterOriginalAirdateOnly will restrict recordings to first-airings and shows with an original airdate greater than or equal to the given date. A first-airing will match regardless of the original airdate - this ensures shows without per-episode information are recorded. Repeats without a known original airdate are not recorded.
 
 Movie rules and DateTimeOnly rules do not currently expire. The expire functionality requires an update to the recording engine due for release in February 2016.
