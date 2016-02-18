@@ -4,7 +4,7 @@ A Series rule will record every unique episode that matches the given criteria w
 
 A Movie rule will record the first showing of the movie that matches the given criteria. The rule will automatically expire after the movie has been recorded. Only one Movie rule can exist per movie.
 
-A DateTimeOnly rule will record a single airing of the specified TV series or movie at the specified date and time. The rule will automatically expire once the time has passed, even if it did not result in a recording. Multiple DateTimeOnly rules can exist for the same series.
+A DateTimeOnly rule will record a single airing of the specified TV series or movie at the specified date and time. The rule will automatically expire once the time has passed, even if it did not result in a recording. DateTimeOnly rules with different date/time values can exist for the same series.
 
 ### API URL:
  `https://my.hdhomerun.com/api/recording_rules`
@@ -16,9 +16,10 @@ A DateTimeOnly rule will record a single airing of the specified TV series or mo
 | RecordingRuleID | string | Optional. Return only the matching rule. |
 | SeriesID | string | Optional. Return only the matching Series or Movie rule. |
 
-Specifying the SeriesID will return the matching Series or Movie rule (if any). It will not return DateTimeOnly rules.
+Specifying the SeriesID will return all rules matching the SeriesID including DateTimeOnly rules.
+If neither RecordingRuleID nor SeriesID are specified then details of all recording rules are returned.
 
-Returns: Details of one or all recording rules, or "null" if no matching rules exist.
+Returns: Details all matching recording rules, or "null" if no matching rules exist.
 
 ### Add a recording rule:
 | Parameter  | Type   | Description |
@@ -35,9 +36,10 @@ Returns: Details of one or all recording rules, or "null" if no matching rules e
 
 A DateTimeOnly rule is created when DateTimeOnly is specified, otherwise a Series or Movie rule is created.
 
-If a Series or Movie rule for the given SeriesID already exists the request is ignored.
+If a Series or Movie rule is specified and a Series or Movie rule already exists it will be updated.
+If a DateTimeOnly rule is specified and a DateTimeOnly rule already exists for the given date/time it will be updated.
 
-Returns: Details of the recording rule that was created, details of the recording rule that already existed, or "null" on failure.
+Returns: Details of all recording rules matching the given SeriesID including the newly created rule, or "null" if the request failed and no other matching rules exist.
 
 ### Modify a recording rule:
 | Parameter  | Type   | Description |
@@ -56,7 +58,7 @@ The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID w
 
 It is not possible to convert between a Series, Movie, or DateTimeOnly rule or to modify the DateTimeOnly property.
 
-Returns: Details of the recording rule after modification, or "null" on failure.
+Returns: Details of all recording rules matching the given SeriesID after modification, or "null" if no matching rules exist.
 
 ### Change the priority of a recording rule:
 | Parameter  | Type   | Description |
@@ -106,4 +108,7 @@ Specifying AfterOriginalAirdateOnly will restrict recordings to first-airings an
 Movie rules and DateTimeOnly rules do not currently expire. The expire functionality requires an update to the recording engine due for release in February 2016.
 
 ### History:
-20160218: The OriginalAirdate associated with the series no longer reported in the recording rule results.
+20160218:
+* Add command will update an existing rule if a collision occurs.
+* The OriginalAirdate associated with the series no longer reported in the recording rule results.
+* Results include all matching rules if a SeriesID is specified.
