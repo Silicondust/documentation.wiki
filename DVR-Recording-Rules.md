@@ -87,9 +87,9 @@ Returns: "null".
             "SeriesID": "11579711",
             "Title": "Skyfall",
             "Synopsis": "With MI6 under attack, James Bond comes to M's rescue when her daunting past comes back to haunt her, forcing him to seek revenge and take down whoever gets in his way in an effort to find the dangerous assassin before its too late. (3.5/4.0)",
-            "OriginalAirdate": 1351209600,
             "ImageURL": "http://my.hdhomerun.com/fyimediaservices/v_3_3_6_1/Program.svc/96/1579711/Primary",
             "ChannelOnly": "2.1",
+            "AfterOriginalAirdateOnly": 1351209600,
             "DateTimeOnly": 1455212160,
             "Priority": 1,
             "StartPadding": 30,
@@ -104,3 +104,6 @@ Returns: "null".
 Specifying AfterOriginalAirdateOnly will restrict recordings to first-airings and shows with an original airdate greater than or equal to the given date. A first-airing will match regardless of the original airdate - this ensures shows without per-episode information are recorded. Repeats without a known original airdate are not recorded.
 
 Movie rules and DateTimeOnly rules do not currently expire. The expire functionality requires an update to the recording engine due for release in February 2016.
+
+### History:
+20160218: The OriginalAirdate associated with the series is no longer reported in the recording rule results.
