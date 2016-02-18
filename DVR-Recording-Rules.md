@@ -106,4 +106,4 @@ Specifying AfterOriginalAirdateOnly will restrict recordings to first-airings an
 Movie rules and DateTimeOnly rules do not currently expire. The expire functionality requires an update to the recording engine due for release in February 2016.
 
 ### History:
-20160218: The OriginalAirdate associated with the series is no longer reported in the recording rule results.
+20160218: The OriginalAirdate associated with the series no longer reported in the recording rule results.
