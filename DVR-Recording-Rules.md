@@ -68,6 +68,8 @@ Returns: Details of all recording rules matching the given SeriesID after modifi
 | RecordingRuleID | string | ID identifying the rule to modify. |
 | AfterRecordingRuleID | string | The new priority of the rule by specifying which rule it should be directly after, or 0 to make the highest priority. |
 
+Priority applies to Series and Movie rules only. DateTimeOnly rules are always highest priority.
+
 Returns: Details of the recording rule after modification, or "null" on failure.
 
 ### Delete a recording rule:
