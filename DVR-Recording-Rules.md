@@ -19,7 +19,7 @@ A DateTimeOnly rule will record a single airing of the specified TV series or mo
 Specifying the SeriesID will return all rules matching the SeriesID including DateTimeOnly rules.
 If neither RecordingRuleID nor SeriesID are specified then details of all recording rules are returned.
 
-Returns: Details all matching recording rules, or "null" if no matching rules exist.
+Returns: Details all matching recording rules, or "null" if no matching rules exist. Results are ordered DateTimeOnly first, then by priority highest first.
 
 ### Add a recording rule:
 | Parameter  | Type   | Description |
