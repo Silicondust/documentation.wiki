@@ -39,7 +39,7 @@ Returns: Details all matching recording rules, or "null" if no matching rules ex
 
 If a Series or Movie rule is specified and a Series or Movie rule already exists it will be updated.
 
-A TeamOnly rule is created when TeamOnly is specified. If a TeamOnly rule is specified and a TeamOnly rule already exists for the given date/time it will be updated. The team name must be an exact match - it is recommended the UI offer a selection of the teams playing and not be prompted to enter a team name.
+A TeamOnly rule is created when TeamOnly is specified. If a TeamOnly rule is specified and a TeamOnly rule already exists for the given team name it will be updated. The team name must be an exact match to the guide to record - it is recommended the UI offer the user the ability to select a team based on episode data and not require the user to enter a team name.
 
 A DateTimeOnly rule is created when DateTimeOnly is specified. If a DateTimeOnly rule is specified and a DateTimeOnly rule already exists for the given date/time it will be updated.
 
