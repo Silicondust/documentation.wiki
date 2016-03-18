@@ -91,7 +91,7 @@ Returns: Details of the recording rule after modification, or "null" on failure.
 
 If RecordingRuleID is specified the given rule is deleted.
 
-If SeriesID and TeamOnly are specified the matching Team rule is delete.
+If SeriesID and TeamOnly are specified the matching TeamOnly rule is delete.
 
 If SeriesID and DateTimeOnly are specified the matching DateTimeOnly rule is delete.
 
@@ -125,9 +125,10 @@ Returns: "null".
 ### Additional Details:
 Specifying AfterOriginalAirdateOnly will restrict recordings to first-airings and shows with an original airdate greater than or equal to the given date. A first-airing will match regardless of the original airdate - this ensures shows without per-episode information are recorded. Repeats without a known original airdate are not recorded.
 
-Movie rules and DateTimeOnly rules do not currently expire. The expire functionality requires an update to the recording engine due for release in February 2016.
-
 ### History:
+20160318:
+* Add TeamOnly rules.
+* Expand delete command.
 20160218:
 * Add command will update an existing rule if a collision occurs.
 * The OriginalAirdate associated with the series no longer reported in the recording rule results.
