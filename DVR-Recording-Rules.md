@@ -92,7 +92,9 @@ Returns: Details of the recording rule after modification, or "null" on failure.
 If RecordingRuleID is specified the given rule is deleted.
 
 If SeriesID and TeamOnly are specified the matching Team rule is delete.
+
 If SeriesID and DateTimeOnly are specified the matching DateTimeOnly rule is delete.
+
 If SeriesID is specified without TeamOnly or DateTimeOnly the matching Series rule is deleted. TeamOnly or DateTimeOnly rules matching the same SeriesID are not affected.
 
 If ProgramID and StartTime are specified the airing is identified in the guide and ALL recording rules that would result in recording the specified airing are deleted.
