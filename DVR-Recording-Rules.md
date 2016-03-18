@@ -4,6 +4,8 @@ A Series rule will record every unique episode that matches the given criteria w
 
 A Movie rule will record the first showing of the movie that matches the given criteria. The rule will automatically expire after the movie has been recorded. Only one Movie rule can exist per movie.
 
+A TeamOnly rule will record every game within a sport series where the specified team is playing.
+
 A DateTimeOnly rule will record a single airing of the specified TV series or movie at the specified date and time. The rule will automatically expire once the time has passed, even if it did not result in a recording. DateTimeOnly rules with different date/time values can exist for the same series.
 
 ### API URL:
@@ -30,14 +32,16 @@ Returns: Details all matching recording rules, or "null" if no matching rules ex
 | RecentOnly | bool | Optional. Record only recent episodes (default 0). |
 | ChannelOnly | string | Optional. Record only on this channel (virtual channel number). |
 | AfterOriginalAirdateOnly | int64 | Optional. Record only if the original airdate is the same or after (UTC unixtime). |
+| TeamOnly | string | Optional. Record only if the given team is playing. |
 | DateTimeOnly | int64 | Optional. Record only if the start date and time exactly matches (UTC unixtime). |
 | StartPadding | uint | Optional. Start recording early (seconds, default 30s, max 1h).
 | EndPadding | uint | Optional. Continue recording past end (seconds, default 30s, max 3h).
 
-A DateTimeOnly rule is created when DateTimeOnly is specified, otherwise a Series or Movie rule is created.
-
 If a Series or Movie rule is specified and a Series or Movie rule already exists it will be updated.
-If a DateTimeOnly rule is specified and a DateTimeOnly rule already exists for the given date/time it will be updated.
+
+A TeamOnly rule is created when TeamOnly is specified. If a TeamOnly rule is specified and a TeamOnly rule already exists for the given date/time it will be updated. The team name must be an exact match - it is recommended the UI offer a selection of the teams playing and not be prompted to enter a team name.
+
+A DateTimeOnly rule is created when DateTimeOnly is specified. If a DateTimeOnly rule is specified and a DateTimeOnly rule already exists for the given date/time it will be updated.
 
 Returns: Details of all recording rules matching the given SeriesID including the newly created rule, or "null" if the request failed and no other matching rules exist.
 
@@ -56,7 +60,8 @@ Returns: Details of all recording rules matching the given SeriesID including th
 
 The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID will modify the matching Series or Movie rule (if any). To modify a DateTimeOnly rule the RecordingRuleID must be specified.
 
-It is not possible to convert between a Series, Movie, or DateTimeOnly rule or to modify the DateTimeOnly property.
+It is not possible to convert between a Series, Movie, Team, or DateTimeOnly rule.
+It is not possible to modify the TeamOnly property of the DateTimeOnly property.
 
 Returns: Details of all recording rules matching the given SeriesID after modification, or "null" if no matching rules exist.
 
@@ -79,8 +84,18 @@ Returns: Details of the recording rule after modification, or "null" on failure.
 | Cmd | string | "delete" |
 | RecordingRuleID | string | Optional. ID identifying the rule to delete. |
 | SeriesID | string | Optional. SeriesID identifying the series or movie to delete. |
+| TeamOnly | string | Optional. Use with SeriesID to match a Team rule. |
+| DateTimeOnly | int64 | Optional. Use with SeriesID to match a DateTimeOnly rule (UTC unixtime). |
+| ProgramID | string | Optional. Use ProgramID + StartTime to identifying a specific airing. |
+| StartTime | int64 | Optional. Use ProgramID + StartTime to identifying a specific airing. |
 
-The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID will delete the matching Series or Movie rule (if any). The RecordingRuleID must be specified to delete DateTimeOnly rules.
+If RecordingRuleID is specified the given rule is deleted.
+
+If SeriesID and TeamOnly are specified the matching Team rule is delete.
+If SeriesID and DateTimeOnly are specified the matching DateTimeOnly rule is delete.
+If SeriesID is specified without TeamOnly or DateTimeOnly the matching Series rule is deleted. TeamOnly or DateTimeOnly rules matching the same SeriesID are not affected.
+
+If ProgramID and StartTime are specified the airing is identified in the guide and ALL recording rules that would result in recording the specified airing are deleted.
 
 Returns: "null".
 
@@ -94,6 +109,7 @@ Returns: "null".
             "ImageURL": "http://my.hdhomerun.com/fyimediaservices/v_3_3_6_1/Program.svc/96/1579711/Primary",
             "ChannelOnly": "2.1",
             "AfterOriginalAirdateOnly": 1351209600,
+            "TeamOnly": "England",
             "DateTimeOnly": 1455212160,
             "Priority": 1,
             "StartPadding": 30,
