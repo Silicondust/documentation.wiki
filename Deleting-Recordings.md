@@ -22,3 +22,5 @@ It is recommended that the user be given the option to delete & re-record for us
 ### History:
 20160427:
 * Initial documentation.
+
+Copyright © 2016 Silicondust USA Inc. \<www.silicondust.com\>.
