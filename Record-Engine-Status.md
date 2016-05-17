@@ -16,6 +16,14 @@ Example: `http://10.20.20.162:4999/discover.json`
         "FreeSpace":1363153027072
     }
 
+| Parameter  | Type   | Description |
+| ---------- | ------ | ----------- |
+| FriendlyName | string | Human readable name. |
+| Version | string | Version string. |
+| BaseURL | url | Base URL for webpages and services. |
+| StorageURL | url | URL for obtaining list of recordings available for playback in json format. |
+| Freespace | int64 | Free space for recordings in bytes. |
+
 ### History:
 20160516:
 * Initial documentation.
