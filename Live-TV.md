@@ -34,7 +34,7 @@ The same ClientID tells the record engine that the previous channel is not longe
 The new SessionID tells the record engine that this is a new request rather than a seek request. Required to handle the situation where the user leaves live TV mode, then a short while later goes back into live TV mode.
 
 ### Multiple live streams (picture-in-picture):
-To stream multiple live streams to the same client use a different ClientID to identify each.
+To stream multiple live streams to the same client use a different ClientID for each.
 
 ### History:
 20160929: Initial documentation.
