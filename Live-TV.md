@@ -10,10 +10,16 @@ Example: `http://10.20.20.162:4999/auto/v2.1?<parameters>`
 ### Parameters:
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
-| ClientID | string | xxx. |
-| SessionID | string | xxx. |
+| ClientID | GUID | Unique ID to identify the player. |
+| SessionID | GUID | Unique ID to identify the channel request. |
 
 Returns: Video stream from the requested channel.
+
+If the app supports multiple running instances on the same computer each instance must have a unique ClientID. The ClientID does not need to be persistent across app launches. A valid implementation is to choose a ClientID when an instance of the app is launched. 
+
+If the app supports picture-in-picture then each "picture" must have a different ClientID so that changing channel on one "picture" does not cancel and free the tuner being used by the other "picture".
+
+The SessionID must be unique for each new request of a channel. This allows the record engine to differentiate between a new request vs a seek within the existing session.
 
 ### Seeking:
 1) Close the existing HTTP connection that is streaming video.
@@ -32,9 +38,6 @@ The record engine automatically limits the amount of back history that is availa
 The same ClientID tells the record engine that the previous channel is not longer of interest. Required to avoid tying up a new tuner with each channel change.
 
 The new SessionID tells the record engine that this is a new request rather than a seek request. Required to handle the situation where the user leaves live TV mode, then a short while later goes back into live TV mode.
-
-### Multiple live streams (picture-in-picture):
-To stream multiple live streams to the same client use a different ClientID for each.
 
 ### History:
 20160929: Initial documentation.
