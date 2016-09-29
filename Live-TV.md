@@ -29,8 +29,14 @@ The record engine automatically limits the amount of back history that is availa
 
 2) Issue a new HTTP connection to request the new channel. Use the same ClientID but a new SessionID.
 
-Using the same ClientID tells the record engine that the previous channel is not longer of interest to this client.
+The same ClientID tells the record engine that the previous channel is not longer of interest.
+
+The new SessionID tells the record engine that this is a new request rather than a seek request. For example if the user leaves live TV mode, then goes back into live TV mode.
+
+### Multiple live streams (picture-in-picture):
+To stream multiple live streams to the same client use a different ClientID to identify each stream.
 
 ### History:
+20160929: Initial documentation.
 
 Copyright © 2016 Silicondust USA Inc. \<www.silicondust.com\>.
