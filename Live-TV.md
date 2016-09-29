@@ -20,12 +20,13 @@ Returns: Video stream from the requested channel.
 
 2) Issue a new HTTP request specifying the desired starting byte offset in the RANGE header. The ClientID and SessionID parameters of the URL must be the same as the original HTTP request.
 
-When attempting to seek beyond the current live point the record engine will return success and will indicate the actual position in the HTTP Content-Range response header. The actual position indicated will be a lower number than the requested position.
+When attempting to seek beyond the current live point the record engine will return success and will indicate the actual (lower) byte position in the HTTP Content-Range response header.
 
-The record engine automatically limits the amount of back history that is available for a channel to avoid running the DVR out of disk space if a client is left playing a channel for an extended period of time. When attempting to seek back to a byte position that before the oldest available data the record engine will return success and will indicate the actual position in the HTTP Content-Range response header. The actual position indicated will be a higher number than the requested position.
+The record engine automatically limits the amount of back history that is available for a channel to avoid running the DVR out of disk space if a client is left playing a channel for an extended period of time. When attempting to seek back to a byte position that before the oldest available data the record engine will return success and will indicate the actual (higher) byte position in the HTTP Content-Range response header.
 
 ### Changing channel:
 1) Close the existing HTTP connection that is streaming video.
+
 2) Issue a new HTTP connection to request the new channel. Use the same ClientID but a new SessionID.
 
 Using the same ClientID tells the record engine that the previous channel is not longer of interest to this client.
