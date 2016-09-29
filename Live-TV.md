@@ -10,8 +10,8 @@ Example: `http://10.20.20.162:4999/auto/v2.1?<parameters>`
 ### Parameters:
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
-| ClientID | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
-| SessionID | string | Optional. Return only the matching rule. |
+| ClientID | string | xxx. |
+| SessionID | string | xxx. |
 
 Returns: Video stream from the requested channel.
 
