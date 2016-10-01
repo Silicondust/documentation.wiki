@@ -11,7 +11,7 @@ Example: `http://10.20.20.162:4999/auto/v2.1?<parameters>`
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | ClientID | GUID | Unique ID to identify the player. |
-| SessionID | GUID | Unique ID to identify the channel request. |
+| SessionID | hex32 | Unique ID to identify the channel request. |
 
 Returns: Video stream from the requested channel.
 
