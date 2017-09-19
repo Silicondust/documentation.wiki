@@ -9,7 +9,7 @@ A TeamOnly rule will record every game within a sport series where the specified
 A DateTimeOnly rule will record a single airing of the specified TV series or movie at the specified date and time. The rule will automatically expire once the time has passed, even if it did not result in a recording. DateTimeOnly rules with different date/time values can exist for the same series.
 
 ### API URL:
- `https://my.hdhomerun.com/api/recording_rules`
+ `https://api.hdhomerun.com/api/recording_rules`
 
 ### List recording rules:
 | Parameter  | Type   | Description |
