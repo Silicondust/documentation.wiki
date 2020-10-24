@@ -7,4 +7,4 @@
 * [Deleting Recordings](Deleting Recordings)
 * [Record Engine Status](Record Engine Status)
 
-Copyright © 2016 Silicondust USA Inc. \<www.silicondust.com\>.
+Copyright © 2016-2020 Silicondust USA Inc. \<www.silicondust.com\>.
