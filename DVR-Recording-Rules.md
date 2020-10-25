@@ -4,9 +4,7 @@ A Series rule will record every unique episode that matches the given criteria w
 
 A Movie rule will record the first showing of the movie that matches the given criteria. The rule will automatically expire after the movie has been recorded. Only one Movie rule can exist per movie.
 
-A TeamOnly rule will record every game within a sport series where the specified team is playing.
-
-A DateTimeOnly rule will record a single airing of the specified TV series or movie at the specified date and time. The rule will automatically expire once the time has passed, even if it did not result in a recording. DateTimeOnly rules with different date/time values can exist for the same series.
+A DateTimeOnly-ChannelOnly rule will record a single airing of the specified TV series or movie at the specified date and time on the specified channel. The rule will automatically expire once the time has passed even if it did not result in a recording. Multiple unique DateTimeOnly-ChannelOnly rules can exist for the same series.
 
 ### API URL:
  `https://api.hdhomerun.com/api/recording_rules`
@@ -15,55 +13,72 @@ A DateTimeOnly rule will record a single airing of the specified TV series or mo
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
-| RecordingRuleID | string | Optional. Return only the matching rule. |
-| SeriesID | string | Optional. Return only the matching Series or Movie rule. |
-
-Specifying the SeriesID will return all rules matching the SeriesID including DateTimeOnly rules.
-If neither RecordingRuleID nor SeriesID are specified then details of all recording rules are returned.
 
 Returns: Details all matching recording rules, or "null" if no matching rules exist. Results are ordered DateTimeOnly first, then by priority highest first.
 
-### Add a recording rule:
+### Add a series recording rule:
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
 | Cmd | string | "add" |
 | SeriesID | string | SeriesID identifying the series or movie to record. |
+| ChannelOnly | string | Optional. Pipe separated list of virtual channel numbers - record only on the specified channels. |
+| TeamOnly | string | Optional. Pipe separated list of team names - record only if one of the specified teams is playing. |
 | RecentOnly | bool | Optional. Record only recent episodes (default 0). |
-| ChannelOnly | string | Optional. Record only on this channel (virtual channel number). |
 | AfterOriginalAirdateOnly | int64 | Optional. Record only if the original airdate is the same or after (UTC unixtime). |
-| TeamOnly | string | Optional. Record only if the given team is playing. |
-| DateTimeOnly | int64 | Optional. Record only if the start date and time exactly matches (UTC unixtime). |
 | StartPadding | uint | Optional. Start recording early (seconds, default 30s, max 1h).
 | EndPadding | uint | Optional. Continue recording past end (seconds, default 30s, max 3h).
 
-If a Series or Movie rule is specified and a Series or Movie rule already exists it will be updated.
+Returns: Details of all recording rules.
 
-A TeamOnly rule is created when TeamOnly is specified. If a TeamOnly rule is specified and a TeamOnly rule already exists for the given team name it will be updated. The team name must be an exact match to the guide to record - it is recommended the UI offer the user the ability to select a team based on episode data and not require the user to enter a team name.
+### Add a DateTimeOnly-ChannelOnly recording rule:
+| Parameter  | Type   | Description |
+| ---------- | ------ | ----------- |
+| DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
+| Cmd | string | "add" |
+| SeriesID | string | SeriesID identifying the series or movie to record. |
+| DateTimeOnly | int64 | Record only the airing that starts at this time (UTC unixtime). |
+| ChannelOnly | string | Record only the airing on this virtual channel number. |
+| StartPadding | uint | Optional. Start recording early (seconds, default 30s, max 1h).
+| EndPadding | uint | Optional. Continue recording past end (seconds, default 30s, max 3h).
 
-A DateTimeOnly rule is created when DateTimeOnly is specified. If a DateTimeOnly rule is specified and a DateTimeOnly rule already exists for the given date/time it will be updated.
+Both DateTimeOnly and ChannelOnly are required. ChannelOnly must be a single channel number.
 
-Returns: Details of all recording rules matching the given SeriesID including the newly created rule, or "null" if the request failed and no other matching rules exist.
+Returns: Details of all recording rules.
 
-### Modify a recording rule:
+### Modify a series recording rule:
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
 | Cmd | string | "change" |
-| RecordingRuleID | string | Optional. ID identifying the rule to modify. |
-| SeriesID | string | Optional. SeriesID identifying the series or movie to delete. |
+| RecordingRuleID | string | Optional/Required. ID identifying the rule to modify. |
+| SeriesID | string | Optional/Required. SeriesID identifying the series or movie to modify. |
+| ChannelOnly | string | Optional. Pipe separated list of virtual channel numbers - record only on the specified channels. |
+| TeamOnly | string | Optional. Pipe separated list of team names - record only if one of the specified teams is playing. |
 | RecentOnly | bool | Optional. Record only recent episodes (default 0). |
-| ChannelOnly | string | Optional. Record only on this channel (virtual channel number or "null" to remove channel restriction). |
 | AfterOriginalAirdateOnly | int64 | Optional. Record only if the original airdate is the same or after (UTC unixtime). |
 | StartPadding | uint | Optional. Start recording early (seconds, default 30s, max 1h).
 | EndPadding | uint | Optional. Continue recording past end (seconds, default 30s, max 3h).
 
-The RecordingRuleID or the SeriesID must be specified. Specifying the SeriesID will modify the matching Series or Movie rule (if any). To modify a DateTimeOnly rule the RecordingRuleID must be specified.
+The RecordingRuleID must be specified or the SeriesID must be specified. The request will be rejected if both are specified.
 
-It is not possible to convert between a Series, Movie, Team, or DateTimeOnly rule.
-It is not possible to modify the TeamOnly property of the DateTimeOnly property.
+Returns: Details of all recording rules.
 
-Returns: Details of all recording rules matching the given SeriesID after modification, or "null" if no matching rules exist.
+### Modify a DateTimeOnly-ChannelOnly recording rule:
+| Parameter  | Type   | Description |
+| ---------- | ------ | ----------- |
+| DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
+| Cmd | string | "change" |
+| RecordingRuleID | string | Optional/Required. ID identifying the rule to modify. |
+| SeriesID | string | Optional/Required. SeriesID identifying the rule to modify. |
+| DateTimeOnly | int64 | Optional/Required. Unix timestamp identifying the rule to modify. |
+| ChannelOnly | string | Optional/Required. Virtual channel number identifying the rule to modify. |
+| StartPadding | uint | Optional. Start recording early (seconds, default 30s, max 1h).
+| EndPadding | uint | Optional. Continue recording past end (seconds, default 30s, max 3h).
+
+The RecordingRuleID must be specified or the SeriesID, DateTimeOnly, and ChannelOnly must be specified.
+
+Returns: Details of all recording rules.
 
 ### Change the priority of a recording rule:
 | Parameter  | Type   | Description |
@@ -73,9 +88,9 @@ Returns: Details of all recording rules matching the given SeriesID after modifi
 | RecordingRuleID | string | ID identifying the rule to modify. |
 | AfterRecordingRuleID | string | The new priority of the rule by specifying which rule it should be directly after, or 0 to make the highest priority. |
 
-Priority applies to Series and Movie rules only. DateTimeOnly rules are always highest priority.
+Priority applies to Series and Movie rules only. DateTimeOnly-ChannelOnly rules are always highest priority.
 
-Returns: Details of the recording rule after modification, or "null" on failure.
+Returns: Details of all recording rules.
 
 ### Delete a recording rule:
 | Parameter  | Type   | Description |
