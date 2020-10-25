@@ -145,9 +145,11 @@ Specifying AfterOriginalAirdateOnly will restrict recordings to first-airings an
 ### History:
 20201024:
 * API changes.
+
 20160318:
 * Add TeamOnly rules.
 * Expand delete command.
+
 20160218:
 * Add command will update an existing rule if a collision occurs.
 * The OriginalAirdate associated with the series no longer reported in the recording rule results.
