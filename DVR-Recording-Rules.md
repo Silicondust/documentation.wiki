@@ -153,4 +153,4 @@ Specifying AfterOriginalAirdateOnly will restrict recordings to first-airings an
 * The OriginalAirdate associated with the series no longer reported in the recording rule results.
 * Results include all matching rules if a SeriesID is specified.
 
-Copyright © 2016 Silicondust USA Inc. \<www.silicondust.com\>.
+Copyright © 2016-2020 Silicondust USA Inc. \<www.silicondust.com\>.
