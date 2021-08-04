@@ -6,7 +6,7 @@ A recording is deleted by sending a request to the record engine hosting the rec
 
 The API URL is unique for each recording. Look for the "CmdURL" in the recorded files json from the record engine. Note that the CmdURL may include parameters which must be preserved.
 
-The API URL must be invoked using a HTTP POST operation. HTTP GET will be rejected with 400 Bad Request.
+The API URL must be invoked using a HTTP POST operation. HTTP GET operations will be rejected with 400 Bad Request.
 
 ### Delete a recording:
 | Parameter  | Type   | Description |
@@ -22,6 +22,9 @@ Normal operation is to delete and not to re-record.
 It is recommended that the user be given the option to delete & re-record for use when a recording isn't correct. For example a show may start and end late due to a prior sporting event running late, there may have been a last minute schedule change, reception issues, etc.
 
 ### History:
+20210804:
+* Document requirement to use HTTP POST.
+
 20160427:
 * Initial documentation.
 
