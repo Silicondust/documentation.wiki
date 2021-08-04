@@ -4,7 +4,9 @@ A recording is deleted by sending a request to the record engine hosting the rec
 
 ### API URL:
 
-The API URL is unique for each recording. Look for the "CmdURL" in the recorded files json from the record engine.  Note that the CmdURL may include parameters which must be preserved.
+The API URL is unique for each recording. Look for the "CmdURL" in the recorded files json from the record engine. Note that the CmdURL may include parameters which must be preserved.
+
+The API URL must be invoked using a HTTP POST operation. HTTP GET will be rejected with 400 Bad Request.
 
 ### Delete a recording:
 | Parameter  | Type   | Description |
