@@ -2,7 +2,6 @@
 
 ### DVR:
 * [Live TV](Live TV)
-* [Poke Record Engine (after rule change)](Poke Record Engine)
 * [Deleting Recordings](Deleting Recordings)
 * [Record Engine Status](Record Engine Status)
 
@@ -18,6 +17,7 @@
 * [Recording Rules](Guide-API-Recording-Rules)
 
 ### Tuner API:
+* [Recording Rule Sync](Tuner-API-Recording-Rule-Sync)
 
 ### Other:
 * [XMLTV Guide Data](XMLTV-Guide-Data)
