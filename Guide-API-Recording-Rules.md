@@ -1,8 +1,8 @@
 ### Introduction:
 
-A Series rule will record every unique episode that matches the given criteria within a TV series. The rule does not expire. Only one Series rule can exist per TV series.
+A Series recording rule will record every unique episode that matches the given criteria within a TV series. The rule does not expire. Only one Series rule can exist per TV series.
 
-A one-time rule (DateTimeOnly+ChannelOnly) will record a single airing of the specified TV series or movie at the specified date and time on the specified channel. The rule will automatically expire once the time has passed even if it did not result in a recording. Multiple unique DateTimeOnly-ChannelOnly rules can exist for the same series.
+A one-time recording rule (DateTimeOnly+ChannelOnly) will record a single airing of the specified TV series or movie at the specified date and time on the specified channel. The rule will automatically expire once the time has passed even if it did not result in a recording. Multiple unique DateTimeOnly-ChannelOnly rules can exist for the same series.
 
 ### API URL:
  `https://api.hdhomerun.com/api/recording_rules`
@@ -29,7 +29,7 @@ Returns: Details all matching recording rules, or "null" if no matching rules ex
 
 Returns: Details of all recording rules.
 
-### Add/modify an airing (DateTimeOnly+ChannelOnly) recording rule:
+### Add/modify a one-time recording rule:
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
