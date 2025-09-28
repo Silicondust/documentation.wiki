@@ -3,7 +3,7 @@
 The up_next API returns series-level airing information grouped into 30-minute timeslots suitable for the Discover Now UI view. Data is available looking forward up to 2 weeks (typical) and looking back up to 2 weeks.
 
 ### API URL:
- `https://api.hdhomerun.com/api/up_next`
+GET `https://api.hdhomerun.com/api/up_next`
 
 ### API Parameters:
 | Parameter  | Type   | Description |
