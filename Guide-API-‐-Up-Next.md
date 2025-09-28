@@ -58,7 +58,7 @@ If a shows starts within 3 minutes (180 seconds) of the end of a timeslot it wil
 
 For past and current timeslots the UI typically displays all shows. The Airing information from the up_next API is ignored.
 
-For future timeslots the UI typically filters the display to only shows that start within the timeslot as determined by the Airing information. Specifically where StartTime >= (Timeslot – 180).
+For future timeslots the UI typically filters the display to only shows that start within the timeslot as determined by the Airing information. Specifically shows where StartTime >= (Timeslot – 180) are displayed.
 
 ### History:
 20250928:
