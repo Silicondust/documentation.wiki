@@ -1,6 +1,6 @@
 ### Introduction:
 
-The up_next API returns series-level airing information grouped into 30-minute timeslots suitable for the Discover Now UI view. Data is available looking forward up to 2 weeks (typical) and looking back up to 2 weeks.
+The up_next API returns series-level airing information grouped into 30-minute timeslots suitable for the Discover Now UI view. Data is available looking forward up to 2 weeks (typical) and looking back up to 2 weeks (typical).
 
 ### API URL:
 GET `https://api.hdhomerun.com/api/up_next`
@@ -11,7 +11,7 @@ GET `https://api.hdhomerun.com/api/up_next`
 | V=2 || Request API Version 2 (latest) |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners |
 | Start | int64 | Optional. Unix timestamp of the first timeslot to return. Default = current time |
-| Count | int | Optional. Number of 30 minute timeslots to return. Defualt = 8, Max = 48 |
+| Count | uint | Optional. Number of 30 minute timeslots to return. Defualt = 8, Max = 48 |
 
 ### Result format:
     {
