@@ -14,7 +14,7 @@ Combining the data into one list:
 > * Apply the episodes API data to every list entry where the above specified key field matches. There can be more than one matching list entry that episodes API data needs to be applied to. If there are no matching recordings insert the episode API entry as a new entry in the list.
 
 ### Suggested Episode:
-* Suggest the most recent recording (if any) IF the most recent recording isn’t fully watched (see Resume Playback for the equation).
+* Suggest the most recent recording if the most recent recording isn’t fully watched (see Resume Playback for the equation).
 * Otherwise it is the next airing (if any).
 * Otherwise it is the most recent recording (if any).
 * Otherwise there is no suggested episode (there are no recordings and no airings).
