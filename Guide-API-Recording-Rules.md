@@ -2,9 +2,7 @@
 
 A Series rule will record every unique episode that matches the given criteria within a TV series. The rule does not expire. Only one Series rule can exist per TV series.
 
-A Movie rule will record the first showing of the movie that matches the given criteria. The rule will automatically expire after the movie has been recorded. Only one Movie rule can exist per movie.
-
-An airing (DateTimeOnly-ChannelOnly) rule will record a single airing of the specified TV series or movie at the specified date and time on the specified channel. The rule will automatically expire once the time has passed even if it did not result in a recording. Multiple unique DateTimeOnly-ChannelOnly rules can exist for the same series.
+A one-time rule (DateTimeOnly+ChannelOnly) will record a single airing of the specified TV series or movie at the specified date and time on the specified channel. The rule will automatically expire once the time has passed even if it did not result in a recording. Multiple unique DateTimeOnly-ChannelOnly rules can exist for the same series.
 
 ### API URL:
  `https://api.hdhomerun.com/api/recording_rules`
@@ -92,6 +90,9 @@ Returns: Details of all recording rules.
 Specifying AfterOriginalAirdateOnly will restrict recordings to first-airings and shows with an original airdate greater than or equal to the given date. A first-airing will match regardless of the original airdate - this ensures shows without per-episode information are recorded. Repeats without a known original airdate are not recorded.
 
 ### History:
+20250928:
+* Minor improvements to the documentation.
+
 20201024:
 * API changes.
 
