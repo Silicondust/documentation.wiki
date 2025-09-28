@@ -5,7 +5,8 @@ A Series recording rule will record every unique episode that matches the given 
 A one-time recording rule (DateTimeOnly+ChannelOnly recording rule) will record a single airing of the specified TV series at the specified date/time and on the specified channel. The rule will automatically expire once the time has passed even if it did not result in a recording. Multiple unique one-time recording rules can exist for the same series.
 
 ### API URL:
- `https://api.hdhomerun.com/api/recording_rules`
+GET `https://api.hdhomerun.com/api/recording_rules`
+POST `https://api.hdhomerun.com/api/recording_rules`
 
 ### List recording rules:
 | Parameter  | Type   | Description |
