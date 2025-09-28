@@ -55,7 +55,9 @@
 
 ### Additional Details:
 
-Separate episodes may have the same ProgramID when First is set. This is most commonly seen with news programming and sporting events.
+ProgramID is not unique for each episode - separate episodes may have the same ProgramID when First is set. This is most commonly seen with news programming and sporting events.
+
+Use EpisodeImageURLTemplate to compute the EpisodeURL for recordings. Replace {ProgramID} with the ProgramID from the recording.
 
 ### History:
 20250928:
