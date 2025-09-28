@@ -3,7 +3,7 @@
 14 day XMLTV guide data is available for HDHomeRun DVR customers to use with third party apps.
 
 ### API URL:
- `https://api.hdhomerun.com/api/xmltv`
+GET `https://api.hdhomerun.com/api/xmltv`
 
 ### API Parameters:
 | Parameter  | Type   | Description |
