@@ -1,3 +1,5 @@
+### Introduction:
+
 When the user selects a series the UI displays episode information - both recorded episodes and future airings.
 
 ### Episodes View data:
