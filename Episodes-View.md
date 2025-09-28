@@ -11,7 +11,7 @@ Combining the data into one list:
 > * Do not de-dupe – every entry from every record engine is a unique recording that will be displayed as a separate episode row to the user.
 2. Merge in the episodes API data into the list:
 > * If First=true in the episodes API data then match by ProgramID + StartTime, otherwise match by ProgramID (only).
-> * Apply the episodes API data to every list entry where the above noted key field matches. There can be more than one matching list entry that episodes API data needs to be applied to. If there are no matching recordings insert the episode API entry as a new entry in the list.
+> * Apply the episodes API data to every list entry where the above specified key field matches. There can be more than one matching list entry that episodes API data needs to be applied to. If there are no matching recordings insert the episode API entry as a new entry in the list.
 
 ### Suggested Episode:
 * The most recent recording (if any) AND the most recent recording isn’t fully watched (see Resume Playback for equation).
