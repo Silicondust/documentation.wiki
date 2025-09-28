@@ -15,6 +15,7 @@
 * [Search (Discover Search)](Guide-API-Search)
 * [Episodes](Guide-API-Episodes)
 * [Recording Rules (Tasks)](Guide-API-Recording-Rules)
+* [Upcoming Recordings](Guide-API-Upcoming-Recordings)
 
 ### Tuner API:
 * [Recording Rule Sync](Tuner-API-Recording-Rule-Sync)
