@@ -48,3 +48,9 @@ Display a dot if a Series recording rule is present in the episodes API data (A 
 ### Right menu Date+Time+Channel dot:
 Display a dot if there is an exact match Date+Time+Channel recording rule present in the episodes API data.
 The dot is always red.
+
+### History:
+20250928:
+* Initial documentation.
+
+Copyright © 2016-2020 Silicondust USA Inc. \<www.silicondust.com\>.
