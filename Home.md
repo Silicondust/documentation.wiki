@@ -14,7 +14,7 @@
 * [Suggest (Discover Shows/Movies/Sports)](Guide-API-Suggest)
 * [Search (Discover Search)](Guide-API-Search)
 * [Episodes](Guide-API-Episodes)
-* [Recording Rules](Guide-API-Recording-Rules)
+* [Recording Rules (Tasks)](Guide-API-Recording-Rules)
 
 ### Tuner API:
 * [Recording Rule Sync](Tuner-API-Recording-Rule-Sync)
