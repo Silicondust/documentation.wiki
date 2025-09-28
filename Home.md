@@ -8,7 +8,7 @@
 * [Record Engine Status](Record Engine Status)
 
 ### UI:
-* [Discover View](Discover-View)
+* [Discover View](UI-Discover-View)
 * [Episodes View](Episodes-View)
 
 ### Guide API:
