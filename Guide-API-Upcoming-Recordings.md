@@ -39,6 +39,8 @@ GET `https://api.hdhomerun.com/api/upcoming_recordings`
 
 ### Additional Details:
 
+RecordingRuleExt is one of RecordDuplicate, RecordIfNotRecorded, DeletedDontRerecord.
+
 ### History:
 20250928:
 * Initial documentation.
