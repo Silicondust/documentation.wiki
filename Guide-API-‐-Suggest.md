@@ -1,6 +1,6 @@
 ### Introduction:
 
-The suggest API returns series-level information for a given Category of show suitable for the Discover-Shows/Movies/Sports UI view.
+The suggest API returns series-level information for a given Category of show suitable for the Discover Shows/Movies/Sports UI view.
 
 ### API URL:
  `https://api.hdhomerun.com/api/suggest`
