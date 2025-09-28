@@ -8,6 +8,8 @@ A one-time recording rule (DateTimeOnly+ChannelOnly recording rule) will record 
 GET|POST `https://api.hdhomerun.com/api/recording_rules`
 
 ### List recording rules:
+GET `https://api.hdhomerun.com/api/recording_rules`
+
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
@@ -15,6 +17,8 @@ GET|POST `https://api.hdhomerun.com/api/recording_rules`
 Returns: Details all matching recording rules, or "null" if no matching rules exist. Results are ordered DateTimeOnly first, then by priority highest first.
 
 ### Add/modify a series recording rule:
+POST `https://api.hdhomerun.com/api/recording_rules`
+
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
@@ -30,6 +34,8 @@ Returns: Details all matching recording rules, or "null" if no matching rules ex
 Returns: Details of all recording rules.
 
 ### Add/modify a one-time recording rule:
+POST `https://api.hdhomerun.com/api/recording_rules`
+
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
@@ -45,6 +51,8 @@ Both DateTimeOnly and ChannelOnly are required. ChannelOnly must be a single cha
 Returns: Details of all recording rules.
 
 ### Change the priority of a recording rule:
+POST `https://api.hdhomerun.com/api/recording_rules`
+
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
@@ -57,6 +65,8 @@ Priority applies to Series and Movie rules only. DateTimeOnly-ChannelOnly rules 
 Returns: Details of all recording rules.
 
 ### Delete a recording rule:
+POST `https://api.hdhomerun.com/api/recording_rules`
+
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
