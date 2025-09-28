@@ -23,7 +23,7 @@ Combining the data into one list:
 If ResumePosition >= EndTime - RecordStartTime - 3m then start playback from the beginning rather than resume.
 
 ### Original Airdate:
-* If First=true OR FirstAiring=true use the StartTime converted from UTC to local time.
+* If First=true (episodes API) OR FirstAiring=true (StorageURL) use the StartTime converted from UTC to local time.
 * Otherwise if OriginalAirdate is present use the OriginalAirdate **without** conversion to local time.
 * Otherwise use StartTime converted from UTC to local time.
 
