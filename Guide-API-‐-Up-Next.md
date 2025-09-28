@@ -54,9 +54,9 @@ The up_next API returns series-level airing information grouped into 30-minute t
 
 If a show crosses multiple 30-minute timeslots it is included in each 30-minute timeslot.
 
-If a shows starts within 3 minutes of the end of a timeslot it will not be included in that timeslot.
+If a shows starts within 3 minutes (180 seconds) of the end of a timeslot it will not be included in that timeslot.
 
-For past and current timeslots all shows are typically displayed. The Airing information from the up_next API is ignored.
+For past and current timeslots the UI typically displays all shows. The Airing information from the up_next API is ignored.
 
 For future timeslots the UI typically filters the display to only shows that start within the timeslot as determined by the Airing information. Specifically where StartTime >= (Timeslot – 180).
 
