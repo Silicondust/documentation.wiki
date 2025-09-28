@@ -52,6 +52,8 @@ The up_next API returns series-level airing information grouped into 30-minute t
 
 ### Additional Details:
 
+Shows are returned in display order within each timeslot and should not be sorted by the UI.
+
 If a show crosses multiple 30-minute timeslots it is included in each 30-minute timeslot.
 
 If a shows starts within 3 minutes (180 seconds) of the end of a timeslot it will not be included in that timeslot.
