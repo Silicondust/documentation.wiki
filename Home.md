@@ -16,6 +16,7 @@
 * [Suggest (Discover Shows/Movies/Sports)](Guide-API-Suggest)
 * [Search (Discover Search)](Guide-API-Search)
 * [Episodes](Guide-API-Episodes)
+* [Recording Rules](Guide-API-Recording-Rules)
 
 ### Other:
 * [XMLTV Guide Data](XMLTV-Guide-Data)
