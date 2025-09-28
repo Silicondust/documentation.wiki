@@ -13,4 +13,7 @@
 ### Guide API:
 * [Episodes](Guide-API-‐-Episodes)
 
+### Other:
+* [XMLTV Guide Data](XMLTV-Guide-Data)
+
 Copyright © 2016-2025 Silicondust USA Inc. \<www.silicondust.com\>.
