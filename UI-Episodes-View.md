@@ -5,7 +5,7 @@ When the user selects a series the UI displays episode information - both record
 ### Episodes View data:
 
 When entering the episodes view pull the following:
-1. Invoke the episodes API specifying the SeriesID - [Guide API - Episodes](Guide-API-‐-Episodes).
+1. Invoke the episodes API specifying the SeriesID - [Guide API - Episodes](Guide-API-Episodes).
 2. Request the list of recorded episodes for the SeriesID from every local device that publishes a StorageURL. Append ?SeriesID=<series id> to the URL specified by StorageURL.
 
 Combining the data into one list:
