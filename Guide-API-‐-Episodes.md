@@ -103,7 +103,7 @@ The episodes API returns series information and airing information of all upcomi
 
 Use EpisodeImageURLTemplate (if present) to compute the EpisodeImageURL for recorded episodes. Replace {ProgramID} with the ProgramID from the recorded episode.
 
-ProgramID is not unique for each episode - separate episodes may have the same ProgramID when First is set. This is most commonly seen with news programming and sporting events.
+ProgramID is not always unique for each episode - separate episodes may have the same ProgramID when First is set. This is most commonly seen with news programming and sporting events.
 
 ### History:
 20250928:
