@@ -9,7 +9,7 @@ Search words less than 3 characters long are ignored.
 A maximum of 100 results are returned.
 
 ### API URL:
- `https://api.hdhomerun.com/api/search`
+GET `https://api.hdhomerun.com/api/search`
 
 ### API Parameters:
 | Parameter  | Type   | Description |
