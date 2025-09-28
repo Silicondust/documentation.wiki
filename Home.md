@@ -12,7 +12,7 @@
 * [Episodes View](UI-Episodes-View)
 
 ### Guide API:
-* [Up Next (Discover Now)](Guide-API-‐-Up-Next)
+* [Up Next (Discover Now)](Guide-API:-Up-Next)
 * [Suggest (Discover Shows/Movies/Sports)](Guide-API-‐-Suggest)
 * [Search (Discover Search)](Guide-API-‐-Search)
 * [Episodes](Guide-API-‐-Episodes)
