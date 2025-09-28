@@ -9,7 +9,7 @@
 
 ### UI:
 * [Discover View](UI-Discover-View)
-* [Episodes View](Episodes-View)
+* [Episodes View](UI-Episodes-View)
 
 ### Guide API:
 * [Up Next (Discover Now)](Guide-API-‐-Up-Next)
