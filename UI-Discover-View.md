@@ -7,9 +7,9 @@ The Discover View consists of three types of content:
 
 ### Discover data:
 
-* Discover Now API: [Up Next](Guide-API-‐-Up-Next)
-* Discover Shows/Movies/Sports API: [Suggest](Guide-API-‐-Suggest)
-* Discover Search API: [Search](Guide-API-‐-Search)
+* Discover Now API: [Up Next](Guide-API-Up-Next)
+* Discover Shows/Movies/Sports API: [Suggest](Guide-API-Suggest)
+* Discover Search API: [Search](Guide-API-Search)
 
 ### History:
 20250928:
