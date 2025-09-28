@@ -1,5 +1,7 @@
 ### Introduction:
 
+The episodes API returns series information and airing information of all upcoming episodes within the next 2 weeks (typical).
+
 ### API URL:
  `https://api.hdhomerun.com/api/episodes`
 
@@ -13,39 +15,83 @@
 ### Result format:
     {
         "Series": {
-            "SeriesID": "C3563232ENQ6DF",
-            "Title": "In the Kitchen With David",
-            "Synopsis": "Innovative appliances, kitchenware and cookbooks; food, fun and everything a home cook needs to create meals and memories.",
-            "Category": "shop",
-            "ImageURL": "https://img.hdhomerun.com/titles/C3563232ENQ6DF.jpg",
-            "BannerURL": "https://img.hdhomerun.com/banners/C3563232ENQ6DF.jpg",
+            "SeriesID": "C191261ENJPCF",
+            "Title": "College Football",
+            "Synopsis": "American college football action.",
+            "Category": "sport",
+            "ImageURL": "https://img.hdhomerun.com/titles/C191261ENJPCF.jpg",
+            "BannerURL": "https://img.hdhomerun.com/banners/C191261ENJPCF.jpg",
             "EpisodeImageURLTemplate": "https://img.hdhomerun.com/episodes/{ProgramID}.jpg"
+            "MovieScore": "3.5/4.0"
         },
-        "RecordingRules": [],
+        "RecordingRules": [
+            {
+                "RecordingRuleID": "12345",
+                "DateTimeOnly": 1760205600,
+                "ChannelOnly": "51.1",
+                "StartPadding": 30,
+                "EndPadding": 30
+            }
+        ],
         "Channels": {
-            "51.8": {
-                "ChannelName": "KPPXDT8",
-                "ChannelImageURL": "https://img.hdhomerun.com/channels/US124730.png"
+            "15.1": {
+                "ChannelName": "KNXVDT",
+                "ChannelImageURL": "https://img.hdhomerun.com/channels/US21210.png"
+            },
+            "10.1": {
+                "ChannelName": "KSAZDT",
+                "ChannelImageURL": "https://img.hdhomerun.com/channels/US21209.png"
             }
         },
+        "Teams": [
+            "Georgia",
+            "Kentucky",
+            "Michigan"
+            "Wisconsin",
+        ],
         "Episodes": [
             {
-                "ProgramID": "SH011588160000",
-                "EpisodeImageURL": "https://img.hdhomerun.com/episodes/SH011588160000.jpg",
-                "OriginalAirdate": 1243123200,
+                "ProgramID": "EP043373526826",
+                "EpisodeTitle": "Kentucky at Georgia",
+                "EpisodeImageURL": "https://img.hdhomerun.com/episodes/EP043373526826.jpg",
+                "Team1": "Kentucky",
+                "Team2": "Georgia",
+                "OriginalAirdate": 1759536000,
+                "First": 1,
                 "Airings": [
                     {
-                        "StartTime": 1759680000,
-                        "EndTime": 1759694400,
+                        "StartTime": 1759593600,
+                        "EndTime": 1759604400,
                         "Channels": [
-                            "51.8"
+                            "15.1",
+                            "10.1",
                         ]
                     },
                     {
-                        "StartTime": 1760284800,
-                        "EndTime": 1760299200,
+                        "StartTime": 1759620600,
+                        "EndTime": 1759633200,
                         "Channels": [
-                            "51.8"
+                            "15.1",
+                            "10.1",
+                        ]
+                    }
+                ]
+            },
+            {
+                "ProgramID": "EP043373526829",
+                "EpisodeTitle": "Wisconsin at Michigan",
+                "EpisodeImageURL": "https://img.hdhomerun.com/episodes/EP043373526829.jpg",
+                "Team1": "Wisconsin",
+                "Team2": "Michigan",
+                "OriginalAirdate": 1759536000,
+                "First": 1,
+                "Airings": [
+                    {
+                        "StartTime": 1759593600,
+                        "EndTime": 1759606200,
+                        "Channels": [
+                            "15.1",
+                            "10.1"
                         ]
                     }
                 ]
@@ -55,9 +101,9 @@
 
 ### Additional Details:
 
-ProgramID is not unique for each episode - separate episodes may have the same ProgramID when First is set. This is most commonly seen with news programming and sporting events.
+Use EpisodeImageURLTemplate (if present) to compute the EpisodeImageURL for recorded episodes. Replace {ProgramID} with the ProgramID from the recorded episode.
 
-Use EpisodeImageURLTemplate to compute the EpisodeURL for recordings. Replace {ProgramID} with the ProgramID from the recording.
+ProgramID is not unique for each episode - separate episodes may have the same ProgramID when First is set. This is most commonly seen with news programming and sporting events.
 
 ### History:
 20250928:
