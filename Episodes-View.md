@@ -1,6 +1,6 @@
-### Episodes View:
-
 When the user selects a series the UI displays episode information - both recorded episodes and future airings.
+
+### Episodes View data:
 
 When entering the episodes view pull the following:
 1. Invoke the episodes API specifying the SeriesID - [Guide API - Episodes](Guide-API-‐-Episodes).
