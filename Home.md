@@ -11,6 +11,7 @@
 * [Episodes View](Episodes-View)
 
 ### Guide API:
+* [Up Next](Guide-API-‐-Up-Next)
 * [Episodes](Guide-API-‐-Episodes)
 
 ### Other:
