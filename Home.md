@@ -2,7 +2,6 @@
 
 ### DVR:
 * [Live TV](Live TV)
-* [Recording Rules](DVR Recording Rules)
 * [Poke Record Engine (after rule change)](Poke Record Engine)
 * [Deleting Recordings](Deleting Recordings)
 * [Record Engine Status](Record Engine Status)
