@@ -13,4 +13,4 @@
 ### Guide API:
 * [Episodes](Guide-API-‐-Episodes)
 
-Copyright © 2016-2020 Silicondust USA Inc. \<www.silicondust.com\>.
+Copyright © 2016-2025 Silicondust USA Inc. \<www.silicondust.com\>.
