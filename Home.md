@@ -15,7 +15,7 @@
 * [Up Next (Discover Now)](Guide-API-Up-Next)
 * [Suggest (Discover Shows/Movies/Sports)](Guide-API-Suggest)
 * [Search (Discover Search)](Guide-API-Search)
-* [Episodes](Guide-API-‐-Episodes)
+* [Episodes](Guide-API-Episodes)
 
 ### Other:
 * [XMLTV Guide Data](XMLTV-Guide-Data)
