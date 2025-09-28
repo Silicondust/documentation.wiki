@@ -101,7 +101,7 @@ The episodes API returns series information and airing information of all upcomi
 
 ### Additional Details:
 
-The record engine does not report EpisodeImageURL for recorded episodes. Use EpisodeImageURLTemplate from the episodes API (if present) to compute the EpisodeImageURL for recorded episodes. Replace {ProgramID} with the ProgramID of the recorded episode.
+If the record engine does not report EpisodeImageURL for a recorded episode use EpisodeImageURLTemplate from the episodes API (if present) to compute the EpisodeImageURL. Replace {ProgramID} with the ProgramID of the recorded episode.
 
 ProgramID is not always unique for each episode - separate episodes may have the same ProgramID when First is set. This is most commonly seen with news programming and sporting events.
 
