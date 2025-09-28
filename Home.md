@@ -11,8 +11,8 @@
 * [Episodes View](Episodes-View)
 
 ### Guide API:
-* [Up Next](Guide-API-‐-Up-Next)
-* [Suggest](Guide-API-‐-Suggest)
+* [Up Next (Discover Now)](Guide-API-‐-Up-Next)
+* [Suggest (Discover Shows/Movies/Sports)](Guide-API-‐-Suggest)
 * [Episodes](Guide-API-‐-Episodes)
 
 ### Other:
