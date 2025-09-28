@@ -89,7 +89,7 @@ Returns: Details of all recording rules.
 ### Additional Details:
 Specifying AfterOriginalAirdateOnly will restrict recordings to first-airings and shows with an original airdate greater than or equal to the given date. A first-airing will match regardless of the original airdate - this ensures shows without per-episode information are recorded. Repeats without a known original airdate are not recorded.
 
-Any time a recording rule is added, deleted, or modified the client is required to send a message to the record engine to tell it to recompute upcoming record tasks - see [Recording Rule Sync](Tuner-API-Recording-Rule-Sync).
+Any time a recording rule is added, deleted, or modified the client is required to send a message to every local device with a StorageURL to tell it to recompute upcoming record tasks - see [Recording Rule Sync](Tuner-API-Recording-Rule-Sync).
 
 ### History:
 20250928:
