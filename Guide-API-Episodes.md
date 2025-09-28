@@ -3,7 +3,7 @@
 The episodes API returns series information and airing information of all upcoming episodes within the next 2 weeks (typical).
 
 ### API URL:
- `https://api.hdhomerun.com/api/episodes`
+GET `https://api.hdhomerun.com/api/episodes`
 
 ### API Parameters:
 | Parameter  | Type   | Description |
