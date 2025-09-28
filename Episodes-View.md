@@ -55,4 +55,4 @@ The dot is always red.
 20250928:
 * Initial documentation.
 
-Copyright © 2016-2020 Silicondust USA Inc. \<www.silicondust.com\>.
+Copyright © 2016-2025 Silicondust USA Inc. \<www.silicondust.com\>.
