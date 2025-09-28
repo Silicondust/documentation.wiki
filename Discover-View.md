@@ -1,6 +1,6 @@
 ### Introduction:
 
-The Discover View contains three types of content:
+The Discover View consists of three types of content:
 * Discover Now
 * Discover Shows/Movies/Sports
 * Discover Search
