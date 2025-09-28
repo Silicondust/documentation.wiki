@@ -6,6 +6,8 @@ If the **first** search word is a number that number is treated as a channel num
 
 Search words less than 3 characters long are ignored.
 
+A maximum of 100 results are returned.
+
 ### API URL:
  `https://api.hdhomerun.com/api/search`
 
