@@ -107,6 +107,6 @@ If the record engine does not report EpisodeImageURL for a recorded episode use 
 
 ### History:
 20250928:
-* Document API.
+* Initial documentation.
 
 Copyright © 2016-2025 Silicondust USA Inc. \<www.silicondust.com\>.
