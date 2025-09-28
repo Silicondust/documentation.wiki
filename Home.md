@@ -12,7 +12,7 @@
 
 ### Guide API:
 * [Up Next](Guide-API-‐-Up-Next)
-* [Suggest](Guide-API---Suggest)
+* [Suggest](Guide-API-‐-Suggest)
 * [Episodes](Guide-API-‐-Episodes)
 
 ### Other:
