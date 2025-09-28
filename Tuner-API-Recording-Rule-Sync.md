@@ -7,7 +7,7 @@ Any time a recording rule is added, deleted, or modified the client is required 
 
 Example: `http://10.20.20.162:4999/recording_events.post?sync`
 
-### Poking the record engine:
+### API Parameters:
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | sync | n/a | No value. |
