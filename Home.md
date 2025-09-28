@@ -7,4 +7,10 @@
 * [Deleting Recordings](Deleting Recordings)
 * [Record Engine Status](Record Engine Status)
 
+### UI:
+* [Episodes View](Episodes-View)
+
+### Guide API:
+* [Episodes](Guide-API-‐-Episodes)
+
 Copyright © 2016-2020 Silicondust USA Inc. \<www.silicondust.com\>.
