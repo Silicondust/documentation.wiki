@@ -15,26 +15,21 @@ Combining the data into one list:
 
 ### Episode view record dot:
 Display a dot if selected_entry.RecordingRule=true. The color of the dot is determined as follows:
-* If selected_entry.RecordingRuleExt=RecordDuplicate:
-> * The dot is red [done].
+* If selected_entry.RecordingRuleExt=RecordDuplicate the dot is red.
 * If selected_entry.RecordingRuleExt=RecordIfNotRecorded:
-> * If the selected entry does not match an existing recording the dot is red [done].
-> * If the selected entry matches an existing recording AND the recording is still in progress the dot is red [done].
+> * If the selected entry does not match an existing recording the dot is red.
+> * If the selected entry matches an existing recording AND the recording is still in progress the dot is red.
 * Otherwise the dot is gray.
-
-There is no dot if ManagedDVR=false as RecordingRule will be false
 
 ### Right menu Auto Record dot:
 Display a dot if a Series recording rule is present in the episodes API data (A Series recording rule is a rule without DateTimeOnly set). The color of the dot is determined as follows:
 * If selected_entry.RecordingRuleExt=RecordDuplicate:
-> * If there is an exact match Date+Time+Channel recording rule present the dot is gray [done].
-> * If there is no exact match Date+Time+Channel recording rule present the dot is red [done].
+> * If there is an exact match Date+Time+Channel recording rule present the dot is gray.
+> * If there is no exact match Date+Time+Channel recording rule present the dot is red.
 * If selected_entry.RecordingRuleExt=RecordIfNotRecorded:
-> * If the selected entry does not match an existing recording the dot is red [done].
-> * If the selected entry matches an existing recording AND the recording is still in progress the dot is red [done].
+> * If the selected entry does not match an existing recording the dot is red.
+> * If the selected entry matches an existing recording AND the recording is still in progress the dot is red.
 * Otherwise the dot is gray.
-
-There is no Auto record menu item if ManagedDVR=false
 
 ### Right menu Date+Time+Channel dot:
 Display a dot if there is an exact match Date+Time+Channel recording rule present in the episodes API data. The dot is always red.
