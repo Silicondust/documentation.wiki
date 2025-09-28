@@ -17,6 +17,8 @@
 * [Episodes](Guide-API-Episodes)
 * [Recording Rules](Guide-API-Recording-Rules)
 
+### Tuner API:
+
 ### Other:
 * [XMLTV Guide Data](XMLTV-Guide-Data)
 
