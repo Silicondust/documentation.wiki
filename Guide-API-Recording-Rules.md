@@ -29,7 +29,7 @@ Returns: Details all matching recording rules, or "null" if no matching rules ex
 
 Returns: Details of all recording rules.
 
-### Add/modify an airing (DateTimeOnly-ChannelOnly) recording rule:
+### Add/modify an airing (DateTimeOnly+ChannelOnly) recording rule:
 | Parameter  | Type   | Description |
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners. |
