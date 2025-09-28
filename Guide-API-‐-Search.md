@@ -1,6 +1,6 @@
 ### Introduction:
 
-The search API returns series-level information for shows matching the given search words. Title, Episode Tile, Series Synopsis, and Episode Synopsis fields are searched.
+The search API returns series-level information for shows matching the given search words suitable for the Discover Search UI view. Title, Episode Tile, Series Synopsis, and Episode Synopsis fields are searched.
 
 If the **first** search word is a number that number is treated as a channel number and the search is restricted to that channel.
 
