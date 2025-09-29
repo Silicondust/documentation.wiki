@@ -22,7 +22,9 @@ Combining the data into one list:
 * Otherwise there is no suggested episode (there are no recordings and no airings).
 
 ### Resume Playback:
-If ResumePosition >= EndTime - RecordStartTime - 3m then start playback from the beginning rather than resume.
+Watched = ResumePosition >= EndTime - RecordStartTime - 180s
+
+If watched start playback from the beginning rather than resume.
 
 RecordStartTime is used as the ResumePosition includes any start padding. EndTime is used so as to ignore any end padding.
 
