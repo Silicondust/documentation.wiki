@@ -10,7 +10,7 @@ GET `https://api.hdhomerun.com/api/guide`
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners |
 | Start | int64 | Optional. Unix timestamp of the start of the time range requested. Default = current time |
-| Duration | uint | Optional. Number of seconds of the time range requested. Default = 4 hours |
+| Duration | uint | Optional. Number of seconds of the time range requested. Default = 4 hours, Max = 24 hours |
 | Channel | string | Optional. Channel number to request guide for. Default = all channels |
 
 ### Result format:
