@@ -3,6 +3,7 @@
 ### UI:
 * [Discover View](UI-Discover-View)
 * [Episodes View](UI-Episodes-View)
+* [Recording Rule Editor](UI-Recording-Rule-Editor)
 
 ### Guide API:
 * [Guide (Live TV)](Guide-API-Guide)
