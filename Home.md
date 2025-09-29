@@ -1,10 +1,5 @@
 # HDHomeRun Developer Documentation
 
-### DVR:
-* [Live TV](Live TV)
-* [Deleting Recordings](Deleting Recordings)
-* [Record Engine Status](Record Engine Status)
-
 ### UI:
 * [Discover View](UI-Discover-View)
 * [Episodes View](UI-Episodes-View)
@@ -23,5 +18,10 @@
 
 ### Other:
 * [XMLTV Guide Data](XMLTV-Guide-Data)
+
+### Old:
+* [Live TV](Live TV)
+* [Deleting Recordings](Deleting Recordings)
+* [Record Engine Status](Record Engine Status)
 
 Copyright © 2016-2025 Silicondust USA Inc. \<www.silicondust.com\>.
