@@ -8,7 +8,7 @@ A one-time recording rule (DateTimeOnly+ChannelOnly recording rule) will record 
 
 The [Episodes API](Guide-API-Episodes) data is needed for for configuring Series recording rule options such as ChannelOnly and TeamOnly. If entering the recording rule editor from the [Episodes View](UI-Episodes-View) the episode data should have already been fetched.
 
-The [Recording Rules API](Guide-API-Recording-Rules) data is needed to obtain the full details of any existing recording rule.
+The [Recording Rules API](Guide-API-Recording-Rules) data is needed to obtain the full details of any existing recording rule so the existing state can be populated in the editor.
 
 ### Channel Filter:
 
