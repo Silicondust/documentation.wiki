@@ -1,6 +1,6 @@
 ### Introduction:
 
-The guide API returns airing information grouped by channel suitable for Live TV guide. Data is available looking forward up to 2 weeks (typical) and looking back up to 2 weeks (typical).
+The guide API returns airing information grouped by channel suitable for displaying Live TV guide. Data is available looking forward up to 2 weeks (typical) and looking back up to 2 weeks (typical).
 
 ### API URL:
 GET `https://api.hdhomerun.com/api/guide`
