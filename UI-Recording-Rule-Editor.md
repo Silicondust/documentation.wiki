@@ -16,7 +16,7 @@ A recording rule can be restricted to match a specific channel, or restricted to
 
 If no ChannelOnly option is provided the rule will match any channel - this is the default behavior. Setting ChannelOnly to all channels currently known to air the series is not the same as the rule will not match if the series later airs on a new channel.
 
-The list of channels available for the user to multi-select must be the complete list of channels from the [Episodes API](Guide-API-Episodes) PLUS any channels already set in the existing recording rule (if any). This is important to allow editing of a recording rule where the user's selected channel(s) are not currently airing the series.
+The list of channels available for the user to multi-select must be the complete list of channels from the [Episodes API](Guide-API-Episodes) **plus** any channels already set in the existing recording rule (if any). This is important to allow editing of a recording rule where the user's selected channel(s) are not currently airing the series.
 
 ### Sports Team Filter:
 
@@ -24,7 +24,7 @@ A recording rule can be restricted to match a specific sports team, or restricte
 
 If no TeamOnly option is provided the rule will match any airing - this is the default behavior. Setting TeamOnly to all teams currently known to be playing in upcoming games is not the same as the rule will not match teams that are not playing in next 2 weeks.
 
-The list of teams available for the user to multi-select must be the complete list of teams from the [Episodes API](Guide-API-Episodes) PLUS any teams already set in the existing recording rule (if any). This is important to allow editing of a recording rule where the user's selected team(s) are not playing in the next 2 weeks.
+The list of teams available for the user to multi-select must be the complete list of teams from the [Episodes API](Guide-API-Episodes) **plus** any teams already set in the existing recording rule (if any). This is important to allow editing of a recording rule where the user's selected team(s) are not playing in the next 2 weeks.
 
 ### History:
 20250929:
