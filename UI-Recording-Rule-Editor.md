@@ -22,7 +22,7 @@ The list of channels available for the user to multi-select must be the complete
 
 A recording rule can be restricted to match a specific sports team, or restricted to match any of a specific list of sports teams.
 
-If no TeamOnly option is provided the rule will match any airing - this is the default behavior. Setting TeamOnly to all teams currently known to be playing in upcoming games is not the same as the rule will not match teams that are not playing in next 2 weeks.
+If no TeamOnly option is provided the rule will match any game - this is the default behavior. Setting TeamOnly to all teams currently known to be playing in upcoming games is not the same as the rule will not match teams that are not playing in next 2 weeks.
 
 The list of teams available for the user to multi-select must be the complete list of teams from the [Episodes API](Guide-API-Episodes) **plus** any teams already set in the existing recording rule (if any). This is important to allow editing of a recording rule where the user's selected team(s) are not playing in the next 2 weeks.
 
