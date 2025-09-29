@@ -45,7 +45,7 @@ GET `https://api.hdhomerun.com/api/guide`
 
 ### Additional Details:
 
-Do not use this API to bulk download guide data. Third party apps that maintain guide data should use the [XMLTV Guide Data](XMLTV-Guide-Data).
+Do not use this API to bulk download guide data. Third party apps that maintain guide data should use the [XMLTV Guide Data](XMLTV-Guide-Data) API.
 
 ### History:
 20250928:
