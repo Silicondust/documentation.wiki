@@ -13,11 +13,15 @@ GET `https://api.hdhomerun.com/api/xmltv`
 ### Additional requirements:
 * The HDHomeRun device(s) must be associated with a HDHomeRun DVR account to access XMLTV guide data.
 * The HTTP client must accept gzip encoding.
+* Do not schedule the download for midnight or a fixed time each day - requests should be made at a random interval. For example after downloading schedule the next download for 20 to 28 hours (randomized delay) in the future.
 
 ### Example:
 curl --compressed https://api.hdhomerun.com/api/xmltv?DeviceAuth=xxx > guide.xml
 
 ### History:
+20251023:
+* Add note regarding scheduling the download.
+
 20250928:
 * Initial documentation.
 
