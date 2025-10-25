@@ -13,7 +13,7 @@ GET `https://api.hdhomerun.com/api/xmltv`
 ### Additional requirements:
 * The HDHomeRun device(s) must be associated with a paid HDHomeRun DVR account to access XMLTV guide data.
 * The HTTP client must accept gzip encoding.
-* The DeviceAuth changes regularly and is valid for 16-24 hours. DeviceAuth must be read from the HDHomeRun tuner(s) each time this API is invoked.
+* The DeviceAuth changes regularly and is valid for 16-24 hours. The DeviceAuth must be read from the HDHomeRun tuner(s) to get the latest value each time this API is invoked.
 * Do not schedule the download for midnight or a fixed time each day - requests should be made at a random interval. For example, after downloading the xmltv guide, schedule the next download for 20 to 28 hours (randomized delay) in the future.
 
 ### Example:
