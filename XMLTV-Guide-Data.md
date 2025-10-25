@@ -1,6 +1,6 @@
 ### Introduction:
 
-14 day XMLTV guide data is available for HDHomeRun customers to use with third party apps. A HDHomeRun tuner and a paid DVR guide subscription is required.
+14 day XMLTV guide data is available for HDHomeRun customers to use with third party apps. A HDHomeRun tuner and a paid DVR guide subscription is required to use this API.
 
 ### API URL:
 GET `https://api.hdhomerun.com/api/xmltv`
