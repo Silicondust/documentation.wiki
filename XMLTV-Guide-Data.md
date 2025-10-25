@@ -1,6 +1,6 @@
 ### Introduction:
 
-14 day XMLTV guide data is available for HDHomeRun DVR customers to use with third party apps.
+14 day XMLTV guide data is available for HDHomeRun customers to use with third party apps. A HDHomeRun tuner and a paid DVR guide subscription is required.
 
 ### API URL:
 GET `https://api.hdhomerun.com/api/xmltv`
@@ -13,12 +13,15 @@ GET `https://api.hdhomerun.com/api/xmltv`
 ### Additional requirements:
 * The HDHomeRun device(s) must be associated with a HDHomeRun DVR account to access XMLTV guide data.
 * The HTTP client must accept gzip encoding.
-* Do not schedule the download for midnight or a fixed time each day - requests should be made at a random interval. For example after downloading schedule the next download for 20 to 28 hours (randomized delay) in the future.
+* Do not schedule the download for midnight or a fixed time each day - requests should be made at a random interval. For example, after downloading the xmltv guide, schedule the next download for 20 to 28 hours (randomized delay) in the future.
 
 ### Example:
 curl --compressed https://api.hdhomerun.com/api/xmltv?DeviceAuth=xxx > guide.xml
 
 ### History:
+20251025:
+* Clarifications.
+
 20251023:
 * Add note regarding scheduling the download.
 
