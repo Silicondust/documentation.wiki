@@ -24,9 +24,13 @@ OR
 * Do not schedule the download for midnight or a fixed time each day - requests should be made at a random interval. For example, after downloading the xmltv guide, schedule the next download for 20 to 28 hours (randomized delay) in the future.
 
 ### Example:
-curl --compressed https://api.hdhomerun.com/api/xmltv?DeviceAuth=xxx > guide.xml
+curl --compressed "https://api.hdhomerun.com/api/xmltv?DeviceAuth=xxx" > guide.xml
+curl --compressed "https://api.hdhomerun.com/api/xmltv?Email=xxx&DeviceIDs=xxx,xxx,xxx" > guide.xml
 
 ### History:
+20251026:
+* URL must be quoted in most shells.
+
 20251025:
 * New Email+DeviceIDs access approach.
 * Clarifications.
