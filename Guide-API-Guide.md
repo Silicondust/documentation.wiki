@@ -10,7 +10,7 @@ GET `https://api.hdhomerun.com/api/guide`
 | ---------- | ------ | ----------- |
 | DeviceAuth | string | Concatenation of the DeviceAuth strings from all HDHomeRun tuners |
 | Start | int64 | Optional. Unix timestamp of the start of the time range requested. Default = current time |
-| Duration | uint | Optional. Number of seconds of the time range requested. Default = 4 hours, Max = 24 hours |
+| Duration | uint | Optional. Number of hours of the time range requested. Default = 4 hours, Max = 24 hours |
 | Channel | string | Optional. Channel number to request guide for. Default = all channels |
 
 ### Result format:
@@ -48,6 +48,9 @@ GET `https://api.hdhomerun.com/api/guide`
 Do not use this API to bulk download guide data. Third party apps that maintain guide data should use the [XMLTV Guide Data](XMLTV-Guide-Data) API.
 
 ### History:
+2025102628:
+* Duration parameter is in hours, not seconds.
+
 20250928:
 * Initial documentation.
 
